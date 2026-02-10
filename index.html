@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok DL Pro</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background: #121212; color: white; padding: 20px; }
+        .box { background: #1e1e1e; padding: 30px; border-radius: 20px; margin-top: 50px; border: 2px solid #00ff88; }
+        input { width: 90%; padding: 15px; border-radius: 10px; border: none; margin-bottom: 15px; background: #333; color: white; }
+        button { background: #00ff88; color: #000; border: none; padding: 15px; border-radius: 10px; width: 90%; font-weight: bold; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2 style="color: #00ff88;">TIKTOK DOWNLOADER</h2>
+        <input type="text" id="url" placeholder="Tempel link video di sini...">
+        <button onclick="proses()">DOWNLOAD VIDEO</button>
+        <p id="msg" style="color: #888; font-size: 12px; margin-top: 10px;"></p>
+    </div>
+    <script>
+        function proses() {
+            const link = document.getElementById('url').value;
+            if(!link) return alert("Linknya mana bos?");
+            document.getElementById('msg').innerHTML = "⏳ Sedang diproses server...";
+            window.location.href = `/dl?url=${link}`;
+        }
+    </script>
+</body>
+</html>
